@@ -12,11 +12,11 @@
 
 ### Мой личный вклад
 - Реализовала страницы о нас, дневник питания и главную страницу, компоненты header и footer.
-- Настроила логику подсчета калорий на основе БЖУ и интерактивный календарь, а также сохранение данных для определенной даты в localStorage.
+- Настроила логику подсчета калорий на основе БЖУ и интерактивный календарь, а также сохранение данных о приемах пищи для определенной даты в localStorage.
 - Участвовала в планировании задач на доске в Github и подготовке макетов страниц в Figma.
 
 ## Ссылки
-- **Запись интервью (в роли кандидата):** [Смотреть видео](https://drive.google.com/file/d/1g3_OYLfpl0tOkPp657VBFdWOziQYqfSz/view?usp=drivesdk)
+- **Запись интервью (в роли кандидата):** [Смотреть видео](https://drive.google.com/file/d/1wVeJc2kWVuf2acxokrBMw2U_gyMZFMSl/view?usp=sharing)
 - **Деплой приложения:** [Открыть приложение](https://latira.github.io/fit-cabinet/)
 - **Общий репозиторий:** [GitHub Repository](https://github.com/Latira/fit-cabinet)
 - **Доска задач:** [GitHub Projects](https://github.com/users/Latira/projects/3)
